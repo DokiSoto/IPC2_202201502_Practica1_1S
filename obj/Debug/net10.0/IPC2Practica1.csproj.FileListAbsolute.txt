@@ -1,0 +1,14 @@
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\bin\Debug\net10.0\IPC2Practica1.exe
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\bin\Debug\net10.0\IPC2Practica1.deps.json
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\bin\Debug\net10.0\IPC2Practica1.runtimeconfig.json
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\bin\Debug\net10.0\IPC2Practica1.dll
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\bin\Debug\net10.0\IPC2Practica1.pdb
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\IPC2Practica1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\IPC2Practica1.AssemblyInfoInputs.cache
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\IPC2Practica1.AssemblyInfo.cs
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\IPC2Practica1.csproj.CoreCompileInputs.cache
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\IPC2Practica1.dll
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\refint\IPC2Practica1.dll
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\IPC2Practica1.pdb
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\IPC2Practica1.genruntimeconfig.cache
+C:\Users\dxssm\source\repos\IPC2Practica1\IPC2Practica1\obj\Debug\net10.0\ref\IPC2Practica1.dll
